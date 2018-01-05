@@ -24,8 +24,7 @@ MotifOverlapR is a computational bioinformatics tool which predicts TFBS by inte
   b. Upload a position weight matrix in the same format as the Jaspar database # ** see link **
   c. Type in a DNA sequence that represents the motif of the TF of interest
 
-![](motifOverlapR/ImagesForReadMe/Slide01.jpg)
-
+[[motifOverlapR/ImagesForReadMe/Slide01.jpg]]
 2. Select how accurately/stringently you wish to identify DNA sequences that match the selected motif
 3. Increasing stringency by identifying motifs in conserved promoter regions
 4. Select the cell type/Tissue in which the to computationally predict the TFBS
