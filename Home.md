@@ -1,4 +1,3 @@
-![motifOverlapR/ImagesForReadMe/Slide01.jpg](motifOverlapR/ImagesForReadMe/Slide01.jpg)
 
 Welcome to the motifOverlapR wiki!
 # motifOverlapR README 
